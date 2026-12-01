@@ -1,0 +1,18 @@
+# Caches y entornos de Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.mpl/
+
+# Temporales de R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Archivos comprimidos intermedios y metadatos de macOS del zip original
+data/*.zip
+data/raw/*.zip
+**/__MACOSX/
+**/.DS_Store
